@@ -40,12 +40,12 @@ Instead of manually evaluating every prospect, the system automatically:
 ## 🏗️ Workflow Architecture
 
 <p align="center">
-  <img src="assets/workflow_part1.png" alt="Workflow — Part 1: Lead Intake to Qualification" width="100%">
+  <img src="assets/workflow_part2.png" alt="Workflow — Part 1: Lead Intake to Qualification" width="100%">
 </p>
 <p align="center"><em>Part 1 — Lead Intake → Validation → Enrichment → Qualification → CRM</em></p>
 
 <p align="center">
-  <img src="assets/workflow_part2.png" alt="Workflow — Part 2: Outreach to Follow-up" width="100%">
+  <img src="assets/workflow_part1.png" alt="Workflow — Part 2: Outreach to Follow-up" width="100%">
 </p>
 <p align="center"><em>Part 2 — Script Generation → Video Webhook → Email → Follow-up Scheduling</em></p>
 
@@ -289,9 +289,9 @@ This project is submitted as part of the **NimbusGuard AI SDR Automation Challen
 
 ## 👨‍💻 Author
 
-**Augrajit**
+**Augrajit Chatterjee**
 
-Mechanical Engineering Undergraduate, CUET
+Mechatronics and Industrial Engineering Undergraduate, CUET
 
 *Submission for the NimbusGuard AI SDR Automation Challenge*
 
